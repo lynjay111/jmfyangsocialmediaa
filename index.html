@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JMFYANG Socials</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    text-align: center;
+
+    background: radial-gradient(circle at top, #1a1a1a, #000 60%),
+                linear-gradient(135deg, #000000, #1a1a1a, #ffd700);
+
+    min-height: 100vh;
+}
+
+/* container */
+.container {
+    max-width: 420px;
+    margin: auto;
+    padding: 40px 15px;
+}
+
+/* HEADER */
+.header {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    color: #ffd700;
+    text-shadow: 0 0 15px rgba(255,215,0,0.6);
+    animation: fadeDown 1s ease;
+}
+
+/* CARD */
+.card {
+    background: rgba(0,0,0,0.65);
+    border: 1px solid rgba(255,215,0,0.3);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px 0;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(255,215,0,0.15);
+
+    transition: 0.3s ease;
+    animation: fadeUp 0.8s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(255,215,0,0.35);
+}
+
+/* PROFILE */
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px solid #ffd700;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+.card h2 {
+    margin: 10px 0 15px;
+    letter-spacing: 2px;
+    color: #ffd700;
+}
+
+/* BUTTONS */
+a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    margin: 10px auto;
+    padding: 12px;
+    width: 100%;
+
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+
+    background: linear-gradient(135deg, #ffd700, #ffcc00);
+    color: black;
+
+    transition: 0.25s ease;
+}
+
+a i {
+    font-size: 18px;
+}
+
+a:hover {
+    background: black;
+    color: #ffd700;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ffd700;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+    .header {
+        font-size: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        JMFYANG SOCIALS
+    </div>
+
+    <!-- CARD 1 -->
+    <div class="card">
+        <img src="sofiadp.png" class="avatar">
+        <h2>SOFIA SMITH</h2>
+
+        <a href="https://www.tiktok.com/@sofiaasmithh6?_r=1&_t=ZS-95c41XeNopA" target="_blank">
+            <i class="fab fa-tiktok"></i> TikTok
+        </a>
+
+        <a href="https://www.instagram.com/_iamsofiasmith?igsh=ZnczdTloZG8zOTN0" target="_blank">
+            <i class="fab fa-instagram"></i> Instagram
+        </a>
+
+        <a href="https://www.facebook.com/share/1B8FF6mtMr/" target="_blank">
+            <i class="fab fa-facebook"></i> Facebook
+        </a>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <img src="jmdp.png" class="avatar">
+        <h2>JM IBARRA</h2>
+
+        <a href="https://www.tiktok.com/@jmdibarra?_r=1&_t=ZS-95c4DFEpgNp" target="_blank">
+            <i class="fab fa-tiktok"></i> TikTok
+        </a>
+
+        <a href="https://www.instagram.com/jmdibarra?igsh=dWQ0cTR2OWg4ejZk" target="_blank">
+            <i class="fab fa-instagram"></i> Instagram
+        </a>
+
+        <a href="https://www.facebook.com/share/1KwJgS1L3w/" target="_blank">
+            <i class="fab fa-facebook"></i> Facebook
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
